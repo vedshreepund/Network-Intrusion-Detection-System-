@@ -1,3 +1,4 @@
+# Build directories
 build/
 cmake-build-*/
 CMakeFiles/
@@ -6,6 +7,7 @@ Makefile
 compile_commands.json
 *.cmake
 
+# Binaries
 *.out
 *.exe
 *.o
@@ -14,21 +16,27 @@ compile_commands.json
 *.dylib
 *.dll
 
+# Debug / profiling
 *.gcda
 *.gcno
 *.prof
 *.gprof
 
+# Logs
 logs/
 *.log
 
+# OS files
 .DS_Store
 Thumbs.db
 
+# IDE
 .vscode/
 .idea/
 
+# Temp
 *.swp
 *.swo
 *.tmp
 *.temp
+
